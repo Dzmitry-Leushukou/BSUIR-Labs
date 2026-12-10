@@ -3,3 +3,7 @@
 **.exe
 **__pycache__
 **.streamlit/
+.build/unica/
+Govno/Conf/.build/.unica-health-probe
+Govno/Conf/ConfigDumpInfo.xml
+Govno/Conf/DumpFilesIndex.txt

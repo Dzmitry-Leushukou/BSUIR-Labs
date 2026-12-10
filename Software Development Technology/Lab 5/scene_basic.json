@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "name": "basic",
+  "objects": [
+    {"id": 1, "name": "root", "parent": null,
+     "components": {"Transform": {"position": [0, 0], "rotation": 0, "scale": [1, 1]}}},
+    {"id": 2, "name": "player", "parent": 1,
+     "components": {"Transform": {"position": [10, 5]},
+                    "Sprite": {"texture": "player.png", "layer": 2},
+                    "Collider": {"type": "aabb", "size": [16, 16]}}},
+    {"id": 3, "name": "ball", "parent": 1,
+     "components": {"Transform": {"position": [40, 5]},
+                    "Collider": {"type": "circle", "radius": 8}}}
+  ]
+}

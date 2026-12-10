@@ -452,219 +452,193 @@
             <mxGeometry height="20" width="92" x="958" y="1098" as="geometry" />
           </mxCell>
         </UserObject>
-        <mxCell id="lb-uc-layer" parent="0" value="Варианты использования" />
-        <mxCell id="lb-one-system" parent="lb-uc-layer" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;rounded=0;container=1;pointerEvents=0;collapsible=0;fillColor=#FFFFFF;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="830" width="1040" x="315" y="85" as="geometry" />
+        <mxCell id="uc-system" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="330" y="30" width="1050" height="900" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-read" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Список вселенных; чтение опубликованных статей, обсуждений и ответов; дерево, предки и потомки; внутренние ссылки; языки статьи и интерфейса; доступные переводы; изображения; публичные профили и копирование ID." value="Просматривать статьи,&lt;br&gt;иерархию и обсуждения" vertex="1">
-          <mxGeometry height="72" width="250" x="50" y="47" as="geometry" />
+        <mxCell id="uc-system-title" value="Информационная система Lore Base" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="330" y="36" width="1050" height="28" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-search" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Полнотекстовый запрос, язык, ограничение ветвью дерева, фрагменты совпадений, переход к статье, следующие и предыдущие результаты." value="Искать опубликованные&lt;br&gt;материалы" vertex="1">
-          <mxGeometry height="72" width="250" x="50" y="143" as="geometry" />
+        <mxCell id="uc-read" value="Просматривать статьи,&lt;br&gt;иерархию и обсуждения" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="83" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-history" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="История выбранного перевода, сведения об авторах и времени, загрузка предыдущих редакций, выбор двух редакций для сравнения." value="Просматривать историю&lt;br&gt;опубликованных редакций" vertex="1">
-          <mxGeometry height="72" width="250" x="50" y="239" as="geometry" />
+        <mxCell id="uc-search" value="Искать опубликованные материалы" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="141" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-auth" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Создание учётной записи, проверка имени и пароля, вход по существующим учётным данным, повторная аутентификация после смены пароля." value="Регистрироваться&lt;br&gt;и входить в систему" vertex="1">
-          <mxGeometry height="72" width="250" x="50" y="335" as="geometry" />
+        <mxCell id="uc-history" value="Просматривать историю&lt;br&gt;опубликованных редакций" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="199" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-account" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Собственный профиль, имя, аватар, пароль, копирование ID; выход; автоматическое продление сеанса; собственные предложения, обращения и журнал действий." value="Управлять учётной записью&lt;br&gt;и личным кабинетом" vertex="1">
-          <mxGeometry height="72" width="250" x="50" y="431" as="geometry" />
+        <mxCell id="uc-auth" value="Регистрироваться и&lt;br&gt;входить в систему" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="257" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-propose" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Все пять типов: новая вселенная, дочерняя статья, перевод, изменение текста и перенос; заголовок, slug, язык и родитель; Markdown, внутренние ссылки, предпросмотр, отправка; новая правка после устаревания." value="Предлагать изменения&lt;br&gt;материалов" vertex="1">
-          <mxGeometry height="72" width="250" x="50" y="527" as="geometry" />
+        <mxCell id="uc-account" value="Управлять учётной записью&lt;br&gt;и личным кабинетом" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="315" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-comments" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Чтение обсуждений и ответов, порционная загрузка; создание комментария и ответа; изменение и мягкое удаление собственных сообщений." value="Управлять своими&lt;br&gt;комментариями и ответами" vertex="1">
-          <mxGeometry height="72" width="250" x="50" y="623" as="geometry" />
+        <mxCell id="uc-propose" value="Предлагать изменения материалов" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="373" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-reports" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Жалоба на статью, жалоба на комментарий, запрос удаления узла с обязательной причиной; свои обращения, статусы, решения и загрузка следующих порций." value="Подавать и отслеживать&lt;br&gt;обращения" vertex="1">
-          <mxGeometry height="72" width="250" x="50" y="719" as="geometry" />
+        <mxCell id="uc-comments" value="Управлять своими&lt;br&gt;комментариями и ответами" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="431" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-diff" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Построчное сравнение двух опубликованных редакций либо исходного и предложенного текста; выделение добавленных и удалённых строк." value="Сравнивать редакции&lt;br&gt;и предлагаемые изменения" vertex="1">
-          <mxGeometry height="72" width="250" x="415" y="47" as="geometry" />
+        <mxCell id="uc-reports" value="Подавать и&lt;br&gt;отслеживать обращения" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="489" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-validate" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="При применении проверяются существование целевых объектов, актуальность исходной редакции, допустимость перевода и переноса, корректность вложенных изображений. Устаревшая правка не применяется." value="Проверить допустимость&lt;br&gt;и актуальность изменения" vertex="1">
-          <mxGeometry height="72" width="250" x="415" y="143" as="geometry" />
+        <mxCell id="uc-audit" value="Просматривать журнал&lt;br&gt;по уровню доступа" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="547" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-leaf" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Удаление допускается только для узла, не имеющего действующих дочерних элементов." value="Проверить отсутствие&lt;br&gt;дочерних узлов" vertex="1">
-          <mxGeometry height="72" width="250" x="415" y="239" as="geometry" />
+        <mxCell id="uc-review-proposals" value="Проверять предложения&lt;br&gt;(одобрять / отклонять)" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="605" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-hierarchy" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Блокировки и изменение роли разрешены только для пользователей строго ниже инициатора. Назначаемая роль также должна быть ниже роли инициатора." value="Проверить иерархию&lt;br&gt;полномочий" vertex="1">
-          <mxGeometry height="72" width="250" x="415" y="335" as="geometry" />
+        <mxCell id="uc-review-reports" value="Рассматривать обращения&lt;br&gt;(принимать / отклонять)" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="663" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-personal-events" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Свои предложения и обращения со статусами и решениями; уведомления об одобрении, отклонении, устаревании, решении по обращению, блокировке, ответе; SSE и восстановление пропущенных сообщений; прочтение, удаление, переход к объекту, порционная загрузка." value="Отслеживать свой вклад&lt;br&gt;и обрабатывать уведомления" vertex="1">
-          <mxGeometry height="72" width="250" x="415" y="431" as="geometry" />
+        <mxCell id="uc-moderate-users" value="Удалять комментарии;&lt;br&gt;управлять блокировками" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="721" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-media" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Прикрепление в редакторе и к своей ожидающей правке; проверка формата и лимитов; вставка в текст; выбор и удаление фона; удаление вложения до отправки; предпросмотр; повтор неудачной загрузки." value="Управлять изображениями&lt;br&gt;и фоном материала" vertex="1">
-          <mxGeometry height="72" width="250" x="415" y="527" as="geometry" />
+        <mxCell id="uc-moderator-roles" value="Управлять ролями модераторов" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="779" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-password" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Новый пароль подтверждается текущим; прежние сеансы отзываются, после сохранения требуется новый вход." value="Сменить пароль" vertex="1">
-          <mxGeometry height="72" width="250" x="415" y="623" as="geometry" />
+        <mxCell id="uc-admin-roles" value="Управлять ролями&lt;br&gt;администраторов" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="360" y="837" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-current-password" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Обязательная проверка текущего пароля при его изменении." value="Подтвердить&lt;br&gt;текущий пароль" vertex="1">
-          <mxGeometry height="72" width="250" x="415" y="719" as="geometry" />
+        <mxCell id="uc-diff-history" value="Сравнивать опубликованные&lt;br&gt;редакции" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="725" y="199" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-review-proposals" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Получение следующей правки с резервом на 30 минут; автор, тип, текст, diff, изображения; комментарий к решению; одобрение и отклонение. Модератор проверяет чужие предложения; администратор также может проверить своё." value="Проверять предложения&lt;br&gt;(одобрять / отклонять)" vertex="1">
-          <mxGeometry height="72" width="220" x="785" y="47" as="geometry" />
+        <mxCell id="uc-password" value="Сменить пароль" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="725" y="257" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-apply" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Создание узла и перевода; сохранение новой редакции и назначение текущей; перенос ветви; публикация изображений и изменение фона; устаревание конфликтующих предложений." value="Применять одобренные&lt;br&gt;изменения материалов" vertex="1">
-          <mxGeometry height="72" width="220" x="785" y="143" as="geometry" />
+        <mxCell id="uc-personal-events" value="Отслеживать свой вклад&lt;br&gt;и обрабатывать уведомления" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="725" y="315" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-review-reports" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Выдача следующего обращения с резервом на 30 минут; просмотр объекта и причины; принятие либо отклонение, комментарий и сохранение решения." value="Рассматривать обращения&lt;br&gt;(принимать / отклонять)" vertex="1">
-          <mxGeometry height="72" width="220" x="785" y="239" as="geometry" />
+        <mxCell id="uc-media" value="Управлять изображениями&lt;br&gt;и фоном материала" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="725" y="373" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-delete-node" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Мягкое удаление узла по принятому запросу с сохранением истории; перед удалением проверяется отсутствие потомков." value="Удалять узлы по&lt;br&gt;одобренным запросам" vertex="1">
-          <mxGeometry height="72" width="220" x="785" y="335" as="geometry" />
+        <mxCell id="uc-diff-review" value="Сравнивать предложенное&lt;br&gt;изменение с текущей редакцией" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="725" y="547" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-moderate-users" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Мягкое удаление любого комментария; поиск пользователя по ID; блокировка и разблокировка нижестоящих пользователей; немедленный отзыв доступа при блокировке." value="Удалять комментарии;&lt;br&gt;управлять блокировками" vertex="1">
-          <mxGeometry height="72" width="220" x="785" y="431" as="geometry" />
+        <mxCell id="uc-apply" value="Применять одобренные&lt;br&gt;изменения материалов" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="725" y="605" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-moderator-roles" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Поиск учётной записи, просмотр текущей роли и состояния; назначение и снятие роли модератора в пределах иерархии." value="Управлять ролями&lt;br&gt;модераторов" vertex="1">
-          <mxGeometry height="72" width="220" x="785" y="527" as="geometry" />
+        <mxCell id="uc-delete-node" value="Удалять узлы по&lt;br&gt;одобренным запросам" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="725" y="663" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-audit" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Пользователь видит свои действия в личном кабинете; модератор – пользователей и модераторов; администратор – также администраторов; суперадминистратор – весь журнал. Подробности события и загрузка следующих записей." value="Просматривать журнал&lt;br&gt;по уровню доступа" vertex="1">
-          <mxGeometry height="72" width="220" x="785" y="623" as="geometry" />
+        <mxCell id="uc-hierarchy" value="Проверить иерархию&lt;br&gt;полномочий" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="725" y="779" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-admin-roles" parent="lb-one-system" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;ellipse;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.4;fontSize=17;spacing=3;" tooltip="Назначение и снятие роли администратора только суперадминистратором. Возможности управления модераторами наследуются от администратора." value="Управлять ролями&lt;br&gt;администраторов" vertex="1">
-          <mxGeometry height="72" width="220" x="785" y="719" as="geometry" />
+        <mxCell id="uc-current-password" value="Подтвердить&lt;br&gt;текущий пароль" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="257" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-relation-1" edge="1" parent="lb-one-system" source="lb-one-diff" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;startArrow=none;fontSize=15;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;jumpStyle=arc;jumpSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="lb-one-history" tooltip="Выбраны две опубликованные редакции" value="«extend»">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint y="-12" as="offset" />
-          </mxGeometry>
+        <mxCell id="uc-validate" value="Проверить допустимость&lt;br&gt;и актуальность изменения" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="605" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-relation-2" edge="1" parent="lb-one-system" source="lb-one-diff" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;startArrow=none;fontSize=15;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;jumpStyle=arc;jumpSize=7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="lb-one-review-proposals" tooltip="Просматривается изменение текста" value="«extend»">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint y="-12" as="offset" />
-          </mxGeometry>
+        <mxCell id="uc-leaf" value="Проверить отсутствие&lt;br&gt;дочерних узлов" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=14;spacingLeft=-6;spacingRight=-6;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="663" width="280" height="54" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-relation-3" edge="1" parent="lb-one-system" source="lb-one-apply" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;startArrow=none;fontSize=15;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="lb-one-review-proposals" tooltip="Предложение одобрено" value="«extend»">
+        <mxCell id="uc-visitor" value="Посетитель" style="shape=umlActor;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;spacingRight=8;html=1;outlineConnect=0;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=15;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="216" y="157" width="48" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-user" value="Пользователь" style="shape=umlActor;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;spacingRight=8;html=1;outlineConnect=0;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=15;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="216" y="418" width="48" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-moderator" value="Модератор" style="shape=umlActor;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;spacingRight=8;html=1;outlineConnect=0;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=15;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="216" y="650" width="48" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-admin" value="Администратор" style="shape=umlActor;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;spacingRight=8;html=1;outlineConnect=0;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=15;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="216" y="770" width="48" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-superadmin" value="Суперадминистратор" style="shape=umlActor;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;spacingRight=8;html=1;outlineConnect=0;strokeColor=#000000;strokeWidth=1.5;fillColor=#FFFFFF;fontSize=15;fontFamily=GOST type A;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="216" y="920" width="48" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-e1" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-visitor" target="uc-read">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-relation-4" edge="1" parent="lb-one-system" source="lb-one-apply" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;startArrow=none;fontSize=15;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;jumpStyle=arc;jumpSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="lb-one-validate" value="«include»">
+        <mxCell id="uc-e2" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-visitor" target="uc-search">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-relation-5" edge="1" parent="lb-one-system" source="lb-one-delete-node" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;startArrow=none;fontSize=15;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="lb-one-review-reports" tooltip="Принят запрос удаления узла" value="«extend»">
+        <mxCell id="uc-e3" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-visitor" target="uc-history">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-relation-6" edge="1" parent="lb-one-system" source="lb-one-delete-node" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;startArrow=none;fontSize=15;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;jumpStyle=arc;jumpSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="lb-one-leaf" value="«include»">
+        <mxCell id="uc-e4" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-visitor" target="uc-auth">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-relation-7" edge="1" parent="lb-one-system" source="lb-one-moderate-users" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;startArrow=none;fontSize=15;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;jumpStyle=arc;jumpSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="lb-one-hierarchy" value="«include»">
+        <mxCell id="uc-e5" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-user" target="uc-account">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-relation-8" edge="1" parent="lb-one-system" source="lb-one-moderator-roles" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;startArrow=none;fontSize=15;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;jumpStyle=arc;jumpSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="lb-one-hierarchy" value="«include»">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint y="10" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="lb-one-relation-9" edge="1" parent="lb-one-system" source="lb-one-admin-roles" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;startArrow=none;fontSize=15;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;jumpStyle=arc;jumpSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="lb-one-hierarchy" value="«include»">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint y="20" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="lb-one-relation-10" edge="1" parent="lb-one-system" source="lb-one-personal-events" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;startArrow=none;fontSize=15;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;jumpStyle=arc;jumpSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="lb-one-account" tooltip="Пользователь открывает сведения о вкладе или уведомления" value="«extend»">
+        <mxCell id="uc-e6" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-user" target="uc-propose">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-relation-11" edge="1" parent="lb-one-system" source="lb-one-media" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;startArrow=none;fontSize=15;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;jumpStyle=arc;jumpSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="lb-one-propose" tooltip="Добавляются изображения или изменяется фон" value="«extend»">
+        <mxCell id="uc-e7" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-user" target="uc-comments">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-relation-12" edge="1" parent="lb-one-system" source="lb-one-password" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;startArrow=none;fontSize=15;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;jumpStyle=arc;jumpSize=7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="lb-one-account" tooltip="Пользователь выбирает смену пароля" value="«extend»">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-18" y="20" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="lb-one-relation-13" edge="1" parent="lb-one-system" source="lb-one-password" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;startArrow=none;fontSize=15;labelBackgroundColor=#FFFFFF;strokeWidth=1.3;jumpStyle=arc;jumpSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="lb-one-current-password" value="«include»">
+        <mxCell id="uc-e8" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-user" target="uc-reports">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-system-title" parent="lb-uc-layer" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;text;align=center;strokeColor=none;fillColor=none;fontSize=21;fontStyle=1;" value="Информационная система Lore Base" vertex="1">
-          <mxGeometry height="28" width="865" x="400" y="92" as="geometry" />
-        </mxCell>
-        <mxCell id="lb-one-visitor" parent="lb-uc-layer" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;shape=umlActor;outlineConnect=0;whiteSpace=wrap;verticalLabelPosition=middle;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.6;fontSize=18;labelPosition=left;align=right;spacingRight=10;labelWidth=165;" value="Посетитель" vertex="1">
-          <mxGeometry height="78" width="48" x="225" y="215" as="geometry" />
-        </mxCell>
-        <mxCell id="lb-one-user" parent="lb-uc-layer" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;shape=umlActor;outlineConnect=0;whiteSpace=wrap;verticalLabelPosition=middle;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.6;fontSize=18;labelPosition=left;align=right;spacingRight=10;labelWidth=165;" value="Пользователь" vertex="1">
-          <mxGeometry height="78" width="48" x="225" y="660" as="geometry" />
-        </mxCell>
-        <mxCell id="lb-one-moderator" parent="lb-uc-layer" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;shape=umlActor;outlineConnect=0;whiteSpace=wrap;verticalLabelPosition=middle;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.6;fontSize=18;labelPosition=right;align=left;spacingLeft=8;labelWidth=165;" value="Модератор" vertex="1">
-          <mxGeometry height="78" width="48" x="1390" y="280" as="geometry" />
-        </mxCell>
-        <mxCell id="lb-one-admin" parent="lb-uc-layer" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;shape=umlActor;outlineConnect=0;whiteSpace=wrap;verticalLabelPosition=middle;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.6;fontSize=18;labelPosition=right;align=left;spacingLeft=8;labelWidth=165;" value="Администратор" vertex="1">
-          <mxGeometry height="78" width="48" x="1390" y="625" as="geometry" />
-        </mxCell>
-        <mxCell id="lb-one-superadmin" parent="lb-uc-layer" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;shape=umlActor;outlineConnect=0;whiteSpace=wrap;verticalLabelPosition=middle;verticalAlign=middle;fillColor=#FFFFFF;strokeWidth=1.6;fontSize=18;labelPosition=right;align=left;spacingLeft=8;labelWidth=165;" value="Суперадминистратор" vertex="1">
-          <mxGeometry height="78" width="48" x="1390" y="810" as="geometry" />
-        </mxCell>
-        <mxCell id="lb-one-association-read" edge="1" parent="lb-uc-layer" source="lb-one-visitor" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=1;entryX=0;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-read" value="">
+        <mxCell id="uc-e9" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-user" target="uc-audit">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-association-search" edge="1" parent="lb-uc-layer" source="lb-one-visitor" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=1;entryX=0;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-search" value="">
+        <mxCell id="uc-e10" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-moderator" target="uc-review-proposals">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-association-history" edge="1" parent="lb-uc-layer" source="lb-one-visitor" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=1;entryX=0;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-history" value="">
+        <mxCell id="uc-e11" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-moderator" target="uc-review-reports">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-association-auth" edge="1" parent="lb-uc-layer" source="lb-one-visitor" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=1;entryX=0;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-auth" value="">
+        <mxCell id="uc-e12" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-moderator" target="uc-moderate-users">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-association-account" edge="1" parent="lb-uc-layer" source="lb-one-user" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=1;entryX=0;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-account" value="">
+        <mxCell id="uc-e13" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-admin" target="uc-moderator-roles">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-association-propose" edge="1" parent="lb-uc-layer" source="lb-one-user" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=1;entryX=0;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-propose" value="">
+        <mxCell id="uc-e14" value="" style="edgeStyle=none;html=1;endArrow=none;startArrow=none;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="uc-superadmin" target="uc-admin-roles">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-association-comments" edge="1" parent="lb-uc-layer" source="lb-one-user" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=1;entryX=0;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-comments" value="">
+        <mxCell id="uc-e15" value="" style="edgeStyle=none;html=1;endArrow=block;endFill=0;endSize=14;startArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="uc-user" target="uc-visitor">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-association-reports" edge="1" parent="lb-uc-layer" source="lb-one-user" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=1;entryX=0;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-reports" value="">
+        <mxCell id="uc-e16" value="" style="edgeStyle=none;html=1;endArrow=block;endFill=0;endSize=14;startArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="uc-moderator" target="uc-user">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-association-review-proposals" edge="1" parent="lb-uc-layer" source="lb-one-moderator" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=0;entryX=1;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-review-proposals" value="">
+        <mxCell id="uc-e17" value="" style="edgeStyle=none;html=1;endArrow=block;endFill=0;endSize=14;startArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="uc-admin" target="uc-moderator">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-association-review-reports" edge="1" parent="lb-uc-layer" source="lb-one-moderator" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=0;entryX=1;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-review-reports" value="">
+        <mxCell id="uc-e18" value="" style="edgeStyle=none;html=1;endArrow=block;endFill=0;endSize=14;startArrow=none;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="uc-superadmin" target="uc-admin">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-association-moderate-users" edge="1" parent="lb-uc-layer" source="lb-one-moderator" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=0;entryX=1;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-moderate-users" value="">
+        <mxCell id="uc-e19" value="«extend»" style="edgeStyle=none;html=1;dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;strokeWidth=1.2;fontSize=13;labelBackgroundColor=#FFFFFF;fontFamily=GOST type A;fontColor=#000000;" edge="1" parent="1" source="uc-diff-history" target="uc-history">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-association-moderator-roles" edge="1" parent="lb-uc-layer" source="lb-one-admin" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=0;entryX=1;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-moderator-roles" value="">
+        <mxCell id="uc-e20" value="«extend»" style="edgeStyle=none;html=1;dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;strokeWidth=1.2;fontSize=13;labelBackgroundColor=#FFFFFF;fontFamily=GOST type A;fontColor=#000000;" edge="1" parent="1" source="uc-password" target="uc-account">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-association-audit" edge="1" parent="lb-uc-layer" source="lb-one-moderator" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=0;entryX=1;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-audit" value="">
+        <mxCell id="uc-e21" value="«extend»" style="edgeStyle=none;html=1;dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;strokeWidth=1.2;fontSize=13;labelBackgroundColor=#FFFFFF;fontFamily=GOST type A;fontColor=#000000;" edge="1" parent="1" source="uc-personal-events" target="uc-account">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-association-admin-roles" edge="1" parent="lb-uc-layer" source="lb-one-superadmin" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=none;startArrow=none;strokeWidth=1.3;exitX=0;entryX=1;exitY=0.5;entryY=0.5;exitPerimeter=0;entryPerimeter=1;" target="lb-one-admin-roles" value="">
+        <mxCell id="uc-e22" value="«extend»" style="edgeStyle=none;html=1;dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;strokeWidth=1.2;fontSize=13;labelBackgroundColor=#FFFFFF;fontFamily=GOST type A;fontColor=#000000;" edge="1" parent="1" source="uc-media" target="uc-propose">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-roles-title" parent="lb-uc-layer" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;text;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=18;" value="Наследование прав участников" vertex="1">
-          <mxGeometry height="25" width="735" x="90" y="950" as="geometry" />
-        </mxCell>
-        <mxCell id="lb-one-role-visitor" parent="lb-uc-layer" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;shape=umlActor;outlineConnect=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;labelWidth=145;whiteSpace=wrap;fillColor=#FFFFFF;strokeWidth=1.2;fontSize=15;" value="Посетитель" vertex="1">
-          <mxGeometry height="58" width="36" x="135" y="988" as="geometry" />
-        </mxCell>
-        <mxCell id="lb-one-role-user" parent="lb-uc-layer" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;shape=umlActor;outlineConnect=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;labelWidth=145;whiteSpace=wrap;fillColor=#FFFFFF;strokeWidth=1.2;fontSize=15;" value="Пользователь" vertex="1">
-          <mxGeometry height="58" width="36" x="280" y="988" as="geometry" />
-        </mxCell>
-        <mxCell id="lb-one-inheritance-user" edge="1" parent="lb-uc-layer" source="lb-one-role-user" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=block;endFill=0;endSize=11;startArrow=none;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="lb-one-role-visitor" value="">
+        <mxCell id="uc-e23" value="«extend»" style="edgeStyle=none;html=1;dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;strokeWidth=1.2;fontSize=13;labelBackgroundColor=#FFFFFF;fontFamily=GOST type A;fontColor=#000000;" edge="1" parent="1" source="uc-diff-review" target="uc-review-proposals">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-role-moderator" parent="lb-uc-layer" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;shape=umlActor;outlineConnect=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;labelWidth=145;whiteSpace=wrap;fillColor=#FFFFFF;strokeWidth=1.2;fontSize=15;" value="Модератор" vertex="1">
-          <mxGeometry height="58" width="36" x="425" y="988" as="geometry" />
-        </mxCell>
-        <mxCell id="lb-one-inheritance-moderator" edge="1" parent="lb-uc-layer" source="lb-one-role-moderator" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=block;endFill=0;endSize=11;startArrow=none;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="lb-one-role-user" value="">
+        <mxCell id="uc-e24" value="«extend»" style="edgeStyle=none;html=1;dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;strokeWidth=1.2;fontSize=13;labelBackgroundColor=#FFFFFF;fontFamily=GOST type A;fontColor=#000000;" edge="1" parent="1" source="uc-apply" target="uc-review-proposals">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-role-admin" parent="lb-uc-layer" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;shape=umlActor;outlineConnect=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;labelWidth=145;whiteSpace=wrap;fillColor=#FFFFFF;strokeWidth=1.2;fontSize=15;" value="Администратор" vertex="1">
-          <mxGeometry height="58" width="36" x="570" y="988" as="geometry" />
-        </mxCell>
-        <mxCell id="lb-one-inheritance-admin" edge="1" parent="lb-uc-layer" source="lb-one-role-admin" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=block;endFill=0;endSize=11;startArrow=none;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="lb-one-role-moderator" value="">
+        <mxCell id="uc-e25" value="«extend»" style="edgeStyle=none;html=1;dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;strokeWidth=1.2;fontSize=13;labelBackgroundColor=#FFFFFF;fontFamily=GOST type A;fontColor=#000000;" edge="1" parent="1" source="uc-delete-node" target="uc-review-reports">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-role-superadmin" parent="lb-uc-layer" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;shape=umlActor;outlineConnect=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;labelWidth=145;whiteSpace=wrap;fillColor=#FFFFFF;strokeWidth=1.2;fontSize=15;" value="Суперадминистратор" vertex="1">
-          <mxGeometry height="58" width="36" x="715" y="988" as="geometry" />
+        <mxCell id="uc-e26" value="«include»" style="edgeStyle=none;html=1;dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;strokeWidth=1.2;fontSize=13;labelBackgroundColor=#FFFFFF;fontFamily=GOST type A;fontColor=#000000;" edge="1" parent="1" source="uc-password" target="uc-current-password">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="lb-one-inheritance-superadmin" edge="1" parent="lb-uc-layer" source="lb-one-role-superadmin" style="html=1;fontFamily=Times New Roman;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;endArrow=block;endFill=0;endSize=11;startArrow=none;strokeWidth=1.3;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" target="lb-one-role-admin" value="">
+        <mxCell id="uc-e27" value="«include»" style="edgeStyle=none;html=1;dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;strokeWidth=1.2;fontSize=13;labelBackgroundColor=#FFFFFF;fontFamily=GOST type A;fontColor=#000000;" edge="1" parent="1" source="uc-apply" target="uc-validate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-e28" value="«include»" style="edgeStyle=none;html=1;dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;strokeWidth=1.2;fontSize=13;labelBackgroundColor=#FFFFFF;fontFamily=GOST type A;fontColor=#000000;" edge="1" parent="1" source="uc-delete-node" target="uc-leaf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-e29" value="«include»" style="edgeStyle=none;html=1;dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;strokeWidth=1.2;fontSize=13;labelBackgroundColor=#FFFFFF;fontFamily=GOST type A;fontColor=#000000;" edge="1" parent="1" source="uc-moderate-users" target="uc-hierarchy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-e30" value="«include»" style="edgeStyle=none;html=1;dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;strokeWidth=1.2;fontSize=13;labelBackgroundColor=#FFFFFF;fontFamily=GOST type A;fontColor=#000000;" edge="1" parent="1" source="uc-moderator-roles" target="uc-hierarchy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-e31" value="«include»" style="edgeStyle=none;html=1;dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=10;strokeColor=#000000;strokeWidth=1.2;fontSize=13;labelBackgroundColor=#FFFFFF;fontFamily=GOST type A;fontColor=#000000;" edge="1" parent="1" source="uc-admin-roles" target="uc-hierarchy">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
